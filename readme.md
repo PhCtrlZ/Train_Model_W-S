@@ -47,7 +47,11 @@ python main.py
 - Log hành động nằm trong `diary.txt` (cùng folder với file chạy).
 
 ---
-
+## Hình ảnh minh họa
 <img width="975" height="437" alt="image" src="https://github.com/user-attachments/assets/dc97ae54-42e4-456f-a83d-5cc7e3084f2a" />
 <img width="975" height="508" alt="image" src="https://github.com/user-attachments/assets/cb78494e-29c6-4bae-a4f5-2c8835110518" />
 
+---
+## Video minh họa
+https://drive.google.com/file/d/1PiNdv9x99rfvS7JiIvDOZR1ZQAaB1_8u/view?usp=sharing
+https://drive.google.com/file/d/1XILQyCCnm6b02dChKw1_Vjn9rwFCGOfx/view?usp=sharing
