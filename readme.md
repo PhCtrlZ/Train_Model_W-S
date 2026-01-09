@@ -1,4 +1,4 @@
-# Farm Action Detector (Watering / Sheering)
+# Detector (Watering / Sheering)
 
 Project này dùng **YOLOv8 + YOLOv8-Pose** để:
 - Detect **người** trên màn hình (screen capture).
@@ -48,7 +48,6 @@ python main.py
 
 ---
 
-## Notes nhanh
-- Nếu bbox can/tools bị “to bất thường”: chỉnh filter:
-  - `OBJ_MAX_AREA_FRAC`, `OBJ_MAX_SIDE_FRAC`, `OBJ_MIN_AREA_PX`
-- Nếu tay hay trượt khỏi bbox: tăng `WRIST_IN_OBJ_PAD`
+<img width="975" height="437" alt="image" src="https://github.com/user-attachments/assets/dc97ae54-42e4-456f-a83d-5cc7e3084f2a" />
+<img width="975" height="508" alt="image" src="https://github.com/user-attachments/assets/cb78494e-29c6-4bae-a4f5-2c8835110518" />
+
